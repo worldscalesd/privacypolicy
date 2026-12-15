@@ -44,118 +44,135 @@
         <h2>WorldScaleSD</h2>
     </div>
 
-    <p>Esta Política de Privacidade descreve como a <strong>WorldScaleSD</strong> ("Nós", "Nosso", "Empresa") coleta, usa, protege e, em certas circunstâncias, compartilha informações pessoais coletadas de usuários ("Usuário", "Você") dos aplicativos móveis (o "Aplicativo") para a plataforma Android.</p>
+    <p>Esta Política de Privacidade descreve como a <strong>WorldScaleSD</strong> ("Nós", "Nosso", "Controlador") trata informações relacionadas aos aplicativos móveis e experiências web complementares publicados sob a conta de desenvolvedor <strong>WorldScaleSD</strong> na plataforma Android (Google Play) e Web/PWA (em conjunto, os "Aplicativos"), incluindo o aplicativo <strong>GameRoom</strong> (<code>br.com.worldscalesd.gameroom</code>).</p>
 
-    <p>Ao usar nossos aplicativos, você concorda com a coleta e o uso de informações de acordo com esta Política. Seus dados são tratados com o máximo cuidado, em conformidade com as leis de proteção de dados aplicáveis.</p>
+    <p><strong>Regra de Aplicabilidade (Escopo Multi-Aplicativos):</strong> esta Política abrange todos os Aplicativos da WorldScaleSD. Contudo, sob o princípio da minimização de dados, <strong>cada seção abaixo aplica-se somente na medida em que o recurso correspondente existir no Aplicativo específico utilizado por você</strong> e estiver declarado em sua respectiva ficha de <em>Segurança dos dados (Data Safety)</em> na Google Play Store. Caso um Aplicativo da WorldScaleSD não possua determinado recurso (como criação de conta, salvamento local de dados, localização, acesso à câmera, multiplayer online, compras no app ou telemetria), o respectivo item deve ser considerado inaplicável àquele Aplicativo e nenhum dado dessa categoria é coletado por ele.</p>
 
-    <h2>1. Coleta e Uso de Informações</h2>
+    <p>Esta Política foi elaborada em conformidade com a Lei Geral de Proteção de Dados Pessoais do Brasil (<strong>LGPD — Lei nº 13.709/2018</strong>), o Regulamento Geral sobre a Proteção de Dados da União Europeia e do Reino Unido (<strong>GDPR / UK GDPR</strong>), a Lei de Privacidade do Consumidor da Califórnia (<strong>CCPA / CPRA</strong>) e as Políticas do Programa para Desenvolvedores da <strong>Google Play</strong>. Para o detalhamento exato dos fluxos do aplicativo <strong>GameRoom</strong>, consulte a <strong>Seção 9 (Anexo Específico — GameRoom)</strong>.</p>
 
-    <h3>1.1. Dados Pessoais Coletados (Exemplos: Ajuste conforme seu App)</h3>
-    <p>Podemos coletar as seguintes categorias de informações, dependendo dos recursos que você utiliza no Aplicativo:</p>
+    <h2>1. Categorias de Dados e Recursos (Conforme Aplicável a Cada Aplicativo)</h2>
+
+    <h3>1.1. Armazenamento Local no Dispositivo (apenas em aplicativos com salvamento local)</h3>
+    <p>Nos Aplicativos que oferecem salvamento de preferências, progresso ou conteúdo criado no próprio aparelho, esses dados são armazenados localmente no dispositivo (por exemplo, armazenamento interno do app, WebView/<code>localStorage</code> ou cache offline) e não são enviados aos servidores da WorldScaleSD, salvo se um recurso de sincronização em nuvem for expressamente informado:</p>
     <ul>
-        <li><strong>Informações Fornecidas Diretamente por Você:</strong>
-            <ul>
-                <li>Nome, endereço de e-mail e senha (para criação de conta).</li>
-                <li>Informações de perfil (como foto de perfil, dados demográficos).</li>
-                <li>Conteúdo gerado ou enviado por você (mensagens, fotos, comentários).</li>
-            </ul>
-        </li>
-        <li><strong>Dados de Uso do Aplicativo:</strong>
-            <ul>
-                <li>Informações sobre como você interage com o Aplicativo (recursos acessados, tempo de uso, telas visitadas).</li>
-                <li>Dados de diagnóstico e falhas.</li>
-            </ul>
-        </li>
-        <li><strong>Informações do Dispositivo:</strong>
-            <ul>
-                <li>Identificador exclusivo do dispositivo, modelo do dispositivo, sistema operacional (versão do Android), configurações de idioma.</li>
-            </ul>
-        </li>
+        <li>Configurações de uso e acessibilidade (idioma, tema, som, vibração, tamanho de fonte, contraste e ergonomia).</li>
+        <li>Progresso local, pontuações, estatísticas, apelidos, listas, grupos, anotações ou configurações de jogos e ferramentas.</li>
+        <li>Cache local de status de acesso/assinatura e resumo técnico offline, quando o Aplicativo integrar compras ou diagnósticos locais.</li>
+        <li><strong>Backup Automático do Android:</strong> nos Aplicativos com a configuração padrão <code>allowBackup</code> habilitada, o sistema operacional Android pode incluir os dados locais no backup criptografado em nuvem da conta Google do próprio usuário, caso ativado no dispositivo.</li>
     </ul>
 
-    <h3>1.2. Dados de Localização (Se Aplicável)</h3>
+    <h3>1.2. Dados Fornecidos Diretamente e Contas (apenas em aplicativos com cadastro ou formulários)</h3>
+    <p>Nos Aplicativos que <strong>não</strong> oferecem criação de conta ou login, não coletamos e-mail, senha, telefone ou foto de perfil. Apenas nos Aplicativos que disponibilizem cadastro, suporte interno ou envio voluntário de conteúdo pelo usuário poderão ser tratados os dados efetivamente informados nesses campos, estritamente para a finalidade exibida no momento da coleta.</p>
+
+    <h3>1.3. Recursos Online e Multiplayer em Tempo Real (apenas em aplicativos com modo online)</h3>
+    <p>Nos Aplicativos que disponibilizam salas ou interações online em tempo real, podem ser transmitidos pela rede, durante a sessão ativa, identificadores efêmeros de sala/sessão, apelido e avatar escolhidos, plataforma utilizada, status de conexão e as ações, jogadas ou textos inseridos pelo usuário na partida. Salvo indicação expressa em contrário no Aplicativo específico, esses dados têm caráter <strong>efêmero</strong> (retransmitidos em tempo real apenas aos participantes da mesma sala) e não são armazenados em banco de dados persistente pela WorldScaleSD. Recomendamos não inserir dados pessoais sensíveis ou confidenciais em apelidos ou campos de jogo.</p>
+
+    <h3>1.4. Telemetria, Analítica, Diagnósticos e <code>AD_ID</code> (apenas em aplicativos com analítica integrada)</h3>
+    <p>Nos Aplicativos que integram serviços de mensuração de uso e estabilidade (como o <strong>Google Analytics for Firebase</strong>), podem ser coletados dados técnicos para análise de desempenho, melhoria de recursos, medição de conversão e diagnóstico de falhas:</p>
     <ul>
-        <li><strong>Coleta de Localização:</strong> Se for necessário o uso da localização, coletamos os dados de localização precisa ou aproximada do seu dispositivo com o seu consentimento, para fornecer recursos baseados em localização. Você pode desativar o rastreamento de localização a qualquer momento nas configurações do seu dispositivo.</li>
+        <li>Eventos de interação no aplicativo, telas ou modos acessados, propriedades técnicas (como idioma e status de plano) e registros de erro/desempenho.</li>
+        <li>Identificadores pseudônimos do dispositivo ou da instalação (como <em>Firebase App Instance ID</em>, identificadores pseudônimos de gerenciamento de assinaturas, serviço de referência de instalação da Google Play — <em>Install Referrer</em> — e, quando incluído pelo SDK no Android, o <strong>Identificador de Publicidade do Android — <code>AD_ID</code> / APIs AdServices</strong>).</li>
+        <li>Informações técnicas do dispositivo (modelo, versão do sistema operacional, versão do aplicativo) e localização aproximada (país/região/cidade) inferida automaticamente pelo endereço IP pelo provedor de analítica.</li>
+        <li><strong>Controle pelo Usuário:</strong> nos Aplicativos sem anúncios de terceiros, eventual coleta do <code>AD_ID</code> pelo SDK de analítica ocorre exclusivamente para mensuração técnica e atribuição, sem venda ou compartilhamento para publicidade comportamental. Você pode redefinir ou limitar o <code>AD_ID</code> a qualquer momento em <em>Configurações &gt; Google &gt; Anúncios</em> no seu dispositivo Android.</li>
     </ul>
 
-    <h3>1.3. Como Usamos as Informações</h3>
-    <p>As informações que coletamos são usadas para as seguintes finalidades:</p>
+    <h3>1.5. Compras no App, Assinaturas e Passes (apenas em aplicativos com monetização)</h3>
+    <p>Nos Aplicativos que oferecem compras avulsas, passes pré-pagos ou assinaturas recorrentes na plataforma Android, todas as transações financeiras são processadas <strong>exclusivamente pelo sistema oficial Google Play Billing</strong>:</p>
     <ul>
-        <li>Fornecer, operar e manter o Aplicativo.</li>
-        <li>Personalizar sua experiência no Aplicativo.</li>
-        <li>Realizar análises e estatísticas para melhorar o desempenho e os recursos do Aplicativo.</li>
-        <li>Comunicação com você (suporte, atualizações, informações importantes).</li>
-        <li>Detectar, prevenir e resolver problemas técnicos ou de segurança.</li>
+        <li><strong>Sem Acesso a Dados Financeiros Sensíveis:</strong> a WorldScaleSD não coleta, não armazena e não tem acesso a números de cartão de crédito, CPF, endereço de cobrança ou credenciais da sua conta Google.</li>
+        <li><strong>Validação de Acesso:</strong> quando o Aplicativo utiliza um provedor técnico de gerenciamento de assinaturas (como o <strong>RevenueCat</strong>), são tratados apenas identificadores pseudônimos, recibos/tokens de compra validados junto à Google Play, identificador do produto, status do direito de acesso (<em>entitlement</em>), período de teste e data de expiração, necessários para liberar e restaurar compras.</li>
+        <li><strong>Cancelamento e Renovação:</strong> assinaturas recorrentes renovam-se automaticamente pela Google Play até serem canceladas pelo usuário em <em>Google Play Store &gt; Pagamentos e assinaturas &gt; Assinaturas</em>. Passes pré-pagos expiram automaticamente ao término do prazo contratado, sem renovação automática.</li>
     </ul>
 
-    <h2>2. Compartilhamento de Informações</h2>
-
-    <p>A WorldScaleSD não compartilha suas informações pessoais com terceiros, exceto nas seguintes situações:</p>
+    <h3>1.6. Permissões Opcionais do Dispositivo — Câmera, Localização e Outras (conforme cada aplicativo)</h3>
     <ul>
-        <li><strong>Com Provedores de Serviços:</strong> Podemos empregar empresas e indivíduos terceirizados para facilitar nosso Aplicativo (ex: serviços de hospedagem, análise de dados, processamento de pagamentos). Esses terceiros têm acesso aos seus dados apenas para realizar tarefas em nosso nome e são obrigados a não divulgá-los ou usá-los para qualquer outra finalidade.</li>
-        <li><strong>Conformidade Legal:</strong> Se exigido por lei ou em resposta a intimações, ordens judiciais ou processos legais válidos.</li>
-        <li><strong>Transferências de Negócios:</strong> Em conexão com qualquer fusão, venda de ativos da empresa, financiamento ou aquisição de toda ou parte de nosso negócio por outra empresa.</li>
-        <li><strong>Com Seu Consentimento:</strong> Compartilharemos informações quando tivermos seu consentimento explícito.</li>
+        <li><strong>Câmera (<code>CAMERA</code>):</strong> solicitada exclusivamente nos Aplicativos que contenham recurso dependente de câmera (como leitura de QR Code) e somente mediante acionamento do usuário. Quando usada para leitura de QR Code, o processamento ocorre localmente em memória no dispositivo, sem gravação, armazenamento ou envio de fotos, vídeos ou áudio a servidores.</li>
+        <li><strong>Localização (GPS):</strong> dados de localização precisa ou aproximada via sensores do aparelho são coletados <strong>exclusivamente</strong> nos Aplicativos que declarem expressamente a permissão de localização no Android e mediante concessão do usuário no sistema. Nos Aplicativos que não solicitam permissão de localização, não há coleta de GPS (podendo ocorrer apenas inferência aproximada de país/cidade por endereço IP pelos provedores de rede ou analítica, quando o Aplicativo se conectar à internet).</li>
+        <li><strong>Rede, Vibração, Segundo Plano e Links:</strong> permissões técnicas como <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>VIBRATE</code>, <code>WAKE_LOCK</code> e <em>Deep Links / App Links</em> são utilizadas apenas quando declaradas pelo Aplicativo específico para conectividade, resposta tátil opcional, entrega breve de telemetria em segundo plano ou abertura direta de conteúdo/convites.</li>
     </ul>
 
-    <h3>2.1. Serviços de Terceiros Utilizados (Exemplos)</h3>
-    <p>O Aplicativo pode utilizar serviços de terceiros que podem coletar informações usadas para identificá-lo:</p>
+    <h2>2. Bases Legais para o Tratamento (LGPD e GDPR)</h2>
+    <p>Quando aplicável ao Aplicativo utilizado, o tratamento de dados apoia-se nas seguintes bases legais:</p>
     <ul>
-        <li>Google Play Services</li>
-        <li>Google Analytics for Firebase (para análise de uso)</li>
-        <li>Entre outros</li>
+        <li><strong>Execução de Contrato ou Procedimentos Preliminares</strong> (LGPD, art. 7º, V; GDPR, art. 6(1)(b)): fornecer os recursos solicitados pelo usuário, como salas multiplayer, leitura local de QR Code e validação/restauração de compras ou assinaturas.</li>
+        <li><strong>Legítimo Interesse</strong> (LGPD, art. 7º, IX; GDPR, art. 6(1)(f)): realizar análises agregadas de uso, garantir estabilidade técnica, aprimorar a experiência dos Aplicativos e prevenir fraudes ou abusos.</li>
+        <li><strong>Cumprimento de Obrigação Legal ou Regulatória</strong> (LGPD, art. 7º, II; GDPR, art. 6(1)(c)): cumprir determinações legais, ordens judiciais e obrigações fiscais ou consumeristas ligadas a transações nas lojas.</li>
+        <li><strong>Consentimento</strong> (LGPD, art. 7º, I; GDPR, art. 6(1)(a)): quando exigido por lei ou pelo sistema operacional (como permissões de câmera ou localização em tempo de execução).</li>
     </ul>
 
-    <h2>3. Segurança dos Dados</h2>
-    <p>A segurança dos seus dados é importante para Nós, mas lembre-se que nenhum método de transmissão pela Internet ou método de armazenamento eletrônico é 100% seguro. Embora nos esforcemos para usar meios comercialmente aceitáveis para proteger seus Dados Pessoais, não podemos garantir sua segurança absoluta.</p>
-
-    <h2>4. Retenção de Dados</h2>
-    <p>Reteremos seus Dados Pessoais apenas pelo tempo necessário para as finalidades estabelecidas nesta Política de Privacidade. Reteremos e usaremos suas informações na medida necessária para cumprir nossas obrigações legais, resolver disputas e fazer cumprir nossos acordos.</p>
-
-    <h2>5. Seus Direitos de Privacidade (LGPD/GDPR)</h2>
-    <p>Você tem o direito de acessar, corrigir, atualizar ou solicitar a exclusão dos seus Dados Pessoais. Para exercer esses direitos, entre em contato conosco através das informações fornecidas na seção "Contato".</p>
-
-    <h2>6. Links para Outros Sites</h2>
-    <p>Nosso Aplicativo pode conter links para outros sites que não são operados por Nós. Se você clicar em um link de terceiros, você será direcionado para o site desse terceiro. Aconselhamos vivamente que você revise a Política de Privacidade de todos os sites que visitar. Não temos controle e não assumimos responsabilidade pelo conteúdo, políticas de privacidade ou práticas de quaisquer sites ou serviços de terceiros.</p>
-
-    <h2>7. Privacidade de Crianças e Adolescentes (Conformidade com a LGPD e o ECA)</h2>
-
-    <p>A WorldScaleSD reafirma seu compromisso em proteger a privacidade e os dados pessoais de crianças e adolescentes, realizando qualquer tratamento de dados <strong>sempre em seu melhor interesse</strong> e em estrita conformidade com a Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018) e o Estatuto da Criança e do Adolescente (ECA).</p>
-
-        <h3>7.1. Princípios Gerais e Classificação Etária</h3>
-
-        <p>Todos os produtos digitais da WorldScaleSD (aplicativos, jogos, websites, etc.) passam por um processo de classificação indicativa. Essa classificação será <strong>exposta de forma clara</strong> na descrição do produto, informando a faixa etária recomendada (Livre, 10 anos, 12 anos, 14 anos, 16 anos, 18 anos) para que pais e responsáveis possam tomar decisões informadas.</p>
-
-        <p>Qualquer informação sobre o tratamento de dados direcionada a este público será fornecida de maneira <strong>simples, clara e acessível</strong>, utilizando, quando necessário, recursos audiovisuais e linguagem apropriada à faixa etária.</p>
-
-        <h3>7.2. Tratamento de Dados de Crianças (Até 12 Anos Incompletos)</h3>
-        <p>Para esta faixa etária, o tratamento de dados pessoais será realizado <strong>apenas mediante o consentimento específico e em destaque dado por, pelo menos, um dos pais ou pelo responsável legal</strong>.</p>
-        <ul>
-            <li><strong>Exceções ao Consentimento:</strong> Dados de crianças poderão ser coletados sem consentimento parental apenas quando a coleta for estritamente necessária para contatar os pais ou o responsável legal (utilizados uma única vez e sem armazenamento), ou para a proteção da própria criança, e em nenhum caso poderão ser repassados a terceiros sem consentimento.</li>
-            <li><strong>A WorldScaleSD se compromete a realizar todos os esforços razoáveis para verificar se o consentimento foi fornecido pelo responsável legal, consideradas as tecnologias disponíveis.</strong></li>
-        </ul>
-
-        <h3>7.3. Tratamento de Dados de Adolescentes (Entre 12 e 18 Anos Incompletos)</h3>
-        <p>O tratamento de dados de adolescentes será feito sob as bases legais apropriadas (como interesse legítimo, execução de contrato, etc.), mas <strong>sempre observando o princípio do melhor interesse</strong> do adolescente. Embora a LGPD não exija o consentimento parental obrigatório para o adolescente, a WorldScaleSD garantirá:</p>
-        <ul>
-            <li>Total transparência e clareza na informação sobre o uso de seus dados.</li>
-            <li>Que o tratamento não seja condicionado à participação em jogos, aplicações ou outras atividades, exceto se os dados forem essenciais para a própria atividade.</li>
-        </ul>
-
-        <h3>7.4. Direitos dos Pais e Responsáveis</h3>
-        <p>Os pais e responsáveis legais têm o direito de solicitar a revogação do consentimento concedido, o acesso facilitado aos dados, a correção ou a exclusão de dados pessoais de seus filhos menores de 18 anos. Para exercer esses direitos, entre em contato conosco por meio das informações fornecidas na seção "Contato".</p>
-
-    <h2>8. Alterações a Esta Política de Privacidade</h2>
-    <p>Podemos atualizar nossa Política de Privacidade periodicamente. Notificaremos você sobre quaisquer alterações publicando a nova Política de Privacidade nesta página e atualizando a "Data de Vigência" no final do documento. Aconselhamos que você revise esta Política de Privacidade periodicamente para quaisquer alterações. As alterações a esta Política de Privacidade são efetivas quando são publicadas nesta página.</p>
-
-    <h2>9. Contato</h2>
-    <p>Se você tiver alguma dúvida sobre esta Política de Privacidade ou sobre as práticas de dados do Aplicativo, entre em contato conosco:</p>
+    <h2>3. Compartilhamento de Informações e Provedores de Serviço</h2>
+    <p>A WorldScaleSD <strong>não vende, não aluga e não comercializa</strong> dados pessoais dos usuários. O compartilhamento ocorre apenas nos Aplicativos que integrem os respectivos serviços técnicos ou por exigência legal:</p>
     <ul>
-        <li><strong>Empresa:</strong> WorldScaleSD</li>
-        <li><strong>E-mail:</strong> worldscalesd@gmail.com</li>
+        <li><strong>Google LLC (Google Play Services, Google Play Billing, Google Analytics for Firebase e STUN):</strong> distribuição na loja, faturamento oficial, mensuração de uso/estabilidade e infraestrutura de rede, conforme os serviços ativos em cada Aplicativo.</li>
+        <li><strong>RevenueCat, Inc.:</strong> validação técnica de compras da Google Play e gestão de direitos de acesso (<em>entitlements</em>), nos Aplicativos que possuem assinaturas ou passes gerenciados por esse provedor.</li>
+        <li><strong>Supabase, Inc. (Supabase Realtime):</strong> retransmissão efêmera em tempo real sobre WebSocket criptografado (<code>WSS</code>), nos Aplicativos que utilizam esse transporte multiplayer.</li>
+        <li><strong>PeerJS / Infraestrutura WebRTC (STUN Google e Cloudflare):</strong> utilizados apenas nos Aplicativos com contingência ponto-a-ponto (P2P), hipótese na qual endereços IP e metadados de conexão podem ser trocados entre os dispositivos participantes e servidores STUN para estabelecer a comunicação.</li>
+        <li><strong>Redes de Distribuição de Conteúdo (jsDelivr e unpkg):</strong> acionadas apenas sob demanda nos Aplicativos que carregam bibliotecas auxiliares remotas quando o dispositivo não possui recurso nativo (recebendo apenas metadados HTTP padrão, como endereço IP e <em>User-Agent</em>).</li>
+        <li><strong>Participantes de Salas Multiplayer:</strong> nos Aplicativos com modo multiplayer, outros jogadores da mesma sala visualizam os dados que você optar por enviar na sessão (como apelido, avatar e respostas/jogadas).</li>
+        <li><strong>Conformidade Legal e Operações Societárias:</strong> mediante ordem judicial, exigência legal ou em caso de fusão, aquisição ou transferência de ativos, preservadas as garantias desta Política.</li>
     </ul>
 
-    <p><strong>Data de Vigência:</strong> 27 de Outubro de 2025</p>
+    <h2>4. Transferência Internacional de Dados</h2>
+    <p>Nos Aplicativos que utilizam provedores de infraestrutura ou analítica em nuvem (como Google, RevenueCat, Supabase, Cloudflare e CDNs), o processamento técnico pode ocorrer em servidores localizados fora do seu país de residência, incluindo os Estados Unidos e a União Europeia. Essas transferências observam o art. 33 da LGPD e o Capítulo V do GDPR, amparadas por cláusulas contratuais padrão (<em>Standard Contractual Clauses</em>) e mecanismos de adequação aplicáveis.</p>
+
+    <h2>5. Segurança dos Dados</h2>
+    <p>Nos Aplicativos que transmitem dados pela internet, adotamos criptografia em trânsito (<strong>HTTPS/TLS</strong>, <strong>WSS</strong> e <strong>DTLS</strong> no WebRTC, conforme o caso) e práticas de minimização de dados. Embora nenhum meio eletrônico ou transmissão pela internet seja absolutamente invulnerável, adotamos medidas técnicas e administrativas compatíveis com a natureza e o risco de cada Aplicativo.</p>
+
+    <h2>6. Retenção e Exclusão de Dados</h2>
+    <ul>
+        <li><strong>Dados Armazenados Localmente no Dispositivo:</strong> permanecem apenas no aparelho até que você os remova dentro do próprio Aplicativo, limpe os dados/armazenamento do aplicativo nas configurações do Android (ou do navegador, em versões web) ou desinstale o Aplicativo.</li>
+        <li><strong>Dados Efêmeros de Sessões Multiplayer:</strong> mantidos apenas em memória durante a sala ativa e sua janela técnica de reconexão, sendo descartados ao encerramento da sessão.</li>
+        <li><strong>Dados Pseudônimos em Provedores de Analítica e Assinatura:</strong> retidos conforme os ciclos operacionais padrão dos respectivos provedores (em regra de 2 a 14 meses para eventos analíticos e pelo período necessário para gestão de assinaturas, restaurações e obrigações legais em registros de compra).</li>
+        <li><strong>Aplicativos Sem Conta vs. Com Conta:</strong> nos Aplicativos sem criação de conta (como o <strong>GameRoom</strong>), não existe conta de usuário em servidor próprio para encerramento. Caso deseje solicitar a exclusão ou desassociação de identificadores pseudônimos (Firebase/RevenueCat) — ou a exclusão de eventual conta em outro Aplicativo da WorldScaleSD que possua login — envie solicitação para <a href="mailto:worldscalesd@gmail.com">worldscalesd@gmail.com</a> informando o nome do Aplicativo e dados necessários para localização do registro. Responderemos nos prazos legais aplicáveis (em regra até 15 dias sob a LGPD e até 30 dias sob o GDPR e CCPA/CPRA).</li>
+    </ul>
+
+    <h2>7. Seus Direitos de Privacidade (LGPD, GDPR e CCPA/CPRA)</h2>
+
+    <h3>7.1. Direitos no Brasil (LGPD — Art. 18)</h3>
+    <p>Você pode solicitar, conforme aplicável ao Aplicativo utilizado: confirmação da existência de tratamento; acesso aos dados; correção de dados incompletos, inexatos ou desatualizados; anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade; portabilidade (quando aplicável); eliminação de dados tratados com consentimento; informação sobre compartilhamentos realizados; revogação de consentimento; além do direito de peticionar à <strong>Autoridade Nacional de Proteção de Dados (ANPD)</strong>.</p>
+
+    <h3>7.2. Direitos no Espaço Econômico Europeu e Reino Unido (GDPR / UK GDPR)</h3>
+    <p>Usuários localizados no EEE ou no Reino Unido têm direito de acesso, retificação, apagamento ("direito ao esquecimento"), limitação do tratamento, portabilidade dos dados, oposição ao tratamento fundamentado em legítimo interesse, retirada do consentimento a qualquer tempo (sem afetar a licitude do tratamento anterior) e direito de apresentar reclamação à autoridade supervisora competente (como a autoridade nacional da UE ou a ICO no Reino Unido).</p>
+
+    <h3>7.3. Direitos na Califórnia, EUA (CCPA / CPRA)</h3>
+    <p>Nos últimos 12 meses, nos Aplicativos da WorldScaleSD que realizam coleta técnica via SDKs ou fluxos online, as categorias de informações pessoais tratadas limitam-se a: (i) <strong>Identificadores pseudônimos</strong> (como <code>AD_ID</code>, <em>Firebase App Instance ID</em>, <em>RevenueCat App User ID</em> e endereço IP transitório); (ii) <strong>Informações comerciais</strong> (histórico e status de compras/assinaturas processadas via Google Play e RevenueCat, quando aplicável); e (iii) <strong>Atividade em rede eletrônica</strong> (eventos de uso e diagnósticos técnicos do aplicativo, quando aplicável). <strong>Não vendemos informações pessoais e não compartilhamos informações pessoais para publicidade comportamental entre contextos</strong> (<em>Do Not Sell or Share My Personal Information</em>). Residentes da Califórnia têm direito a saber/acessar, corrigir, solicitar exclusão de dados pessoais e não sofrer discriminação pelo exercício de seus direitos.</p>
+
+    <h2>8. Privacidade de Crianças, Adolescentes e Classificação Etária</h2>
+    <p>A WorldScaleSD respeita a proteção integral de crianças e adolescentes em conformidade com a LGPD (art. 14), o Estatuto da Criança e do Adolescente (ECA), o GDPR (art. 8), o COPPA e as políticas da Google Play:</p>
+    <ul>
+        <li><strong>Classificação Indicativa por Aplicativo:</strong> cada Aplicativo da WorldScaleSD exibe de forma clara sua classificação etária oficial na Google Play Store para que pais e responsáveis possam tomar decisões informadas e utilizar os controles parentais da loja.</li>
+        <li><strong>Aplicativos Não Direcionados a Crianças Menores de 13 Anos:</strong> salvo quando um Aplicativo específico for expressamente classificado e configurado para o público infantil na Google Play, os Aplicativos da WorldScaleSD não são direcionados a crianças menores de 13 anos (ou abaixo da idade mínima legal de consentimento digital em sua jurisdição sem autorização parental) e não coletam intencionalmente dados pessoais de crianças. Caso pais ou responsáveis acreditem que uma criança utilizou ou forneceu dados sem autorização, entre em contato pelo e-mail <a href="mailto:worldscalesd@gmail.com">worldscalesd@gmail.com</a> para imediata exclusão dos registros aplicáveis.</li>
+        <li><strong>Conteúdo Adulto Opcional (+18):</strong> quando um Aplicativo oferecer conteúdo opcional adulto devidamente sinalizado com selo <strong>+18</strong>, tal conteúdo destina-se exclusivamente a maiores de 18 anos, devendo pais e responsáveis supervisionar o uso do dispositivo por adolescentes.</li>
+    </ul>
+
+    <h2>9. Anexo Específico — Aplicativo GameRoom (<code>br.com.worldscalesd.gameroom</code>)</h2>
+    <p>Para máxima transparência e total alinhamento com a ficha de <em>Segurança dos dados</em> do aplicativo <strong>GameRoom</strong> (Android e PWA) na Google Play Store, detalhamos abaixo exatamente o que se aplica — e o que não se aplica — a este aplicativo:</p>
+    <ul>
+        <li><strong>O que o GameRoom NÃO coleta nem realiza:</strong> não exige nem possui criação de conta, login, e-mail, senha ou telefone; não solicita permissão de GPS nem coleta localização precisa; não grava nem envia fotos, vídeos ou áudio pela câmera; não exibe anúncios de terceiros; não armazena histórico de respostas, dicas ou conversas de partidas em banco de dados persistente.</li>
+        <li><strong>Armazenamento Local (<code>localStorage</code> / Cache PWA):</strong> salva apenas no dispositivo as preferências de interface e acessibilidade, idioma (<code>pt</code>, <code>en</code>, <code>es</code>, <code>uk</code>), apelido opcional (até 18 caracteres), mascote, progressão de XP/nível e Desafio do Dia, <em>Grupos da Mesa</em> (nomes de participantes e placares de vitórias por jogo), placares de <em>Pontuação</em> e <em>Fichas</em>, textos e desenhos da <em>Lousa</em>, baralhos personalizados, cache de status do <em>GameRoom Club</em> e resumo local de funil offline (sujeito ao <code>allowBackup</code> padrão do Android, se ativado no aparelho).</li>
+        <li><strong>Multiplayer Online em Tempo Real (Efêmero):</strong> utiliza <strong>Supabase Realtime</strong> (WebSocket seguro <code>WSS</code>, com janela de reconexão de até 45 segundos) como transporte principal e <strong>PeerJS / WebRTC</strong> (via servidores STUN do Google e da Cloudflare, com troca técnica de IP entre pares apenas em fallback) como contingência. Transmite em memória apenas durante a sala ativa: apelido, avatar, plataforma, status de conexão, respostas digitadas e perguntas anônimas em <em>Quebrar o Gelo</em>, reações rápidas, dicas e votos em <em>Impostor</em>, dicas e palavras em <em>Contato</em>, e jogadas/pontuações em <em>Quem sabe mais?</em>, <em>Senha</em> e <em>Jogo dos Pontos</em>.</li>
+        <li><strong>Permissão de Câmera (<code>CAMERA</code>, <code>required="false"</code>):</strong> opcional e acionada somente quando o usuário toca em <strong>Ler QR</strong> para entrar em uma sala multiplayer. A leitura ocorre 100% no dispositivo via API nativa <em>BarcodeDetector</em> (ou fallback <em>jsQR</em> carregado sob demanda via CDN <em>jsDelivr</em>), sem gravação ou envio de imagens.</li>
+        <li><strong>Analítica e <code>AD_ID</code>:</strong> na versão Android, utiliza <strong>Google Analytics for Firebase</strong> para eventos de uso, diagnósticos técnicos e propriedades (<code>plan_tier</code>, <code>locale</code>, <code>has_hosted</code>), podendo tratar <em>Firebase App Instance ID</em>, <em>Install Referrer</em>, localização aproximada inferida por IP e <code>AD_ID</code> / APIs <code>AdServices</code> <strong>exclusivamente para analítica</strong> (sem exibição de anúncios). Quando o serviço de assinaturas está ativo, o <em>RevenueCat App User ID</em> e o <em>Firebase App Instance ID</em> são vinculados de forma pseudônima para mensuração do <em>GameRoom Club</em>.</li>
+        <li><strong>Monetização (<em>GameRoom Club</em>):</strong> utiliza <strong>Google Play Billing</strong> com orquestração via <strong>RevenueCat</strong> para os planos de assinatura com renovação automática <strong>Mensal</strong> (<code>gameroom_club_monthly</code>) e <strong>Anual</strong> (<code>gameroom_club_annual</code>, com eventual período de teste gratuito elegível na Google Play) e o <strong>Passe de Fim de Semana de 3 dias</strong> (<code>gameroom_club_weekend</code>, pré-pago e sem renovação automática), sob a regra <em>"1 Host paga, a mesa inteira joga"</em> (convidados jogam grátis herdando recursos da sala do anfitrião). Também registra o atributo técnico de origem da tela de oferta (<code>last_paywall_source</code>) no RevenueCat, sem acesso da WorldScaleSD a dados de cartão ou cobrança.</li>
+        <li><strong>Links de Convite:</strong> utiliza <em>Deep Link</em> (<code>gameroom://join</code>) e <em>App Link</em> (<code>https://worldscalesd.github.io/site/invite.html</code>) para abrir salas diretamente ou encaminhar convidados à página oficial do GameRoom na Google Play.</li>
+        <li><strong>Faixa Etária e Baralho +18:</strong> o GameRoom não é direcionado a crianças menores de 13 anos e contém o baralho opcional <strong>"Picante +18"</strong> no jogo <em>Quebrar o Gelo</em> (sinalizado com selo <strong>+18</strong> e restrito ao <em>GameRoom Club</em>), destinado exclusivamente a usuários adultos maiores de 18 anos.</li>
+    </ul>
+
+    <h2>10. Links para Outros Sites e Serviços</h2>
+    <p>Os Aplicativos e páginas de convite podem conter links para sites ou serviços externos não operados pela WorldScaleSD (como a Google Play Store ou páginas de terceiros). Recomendamos revisar as políticas de privacidade de terceiros envolvidos quando aplicáveis ao Aplicativo utilizado, incluindo <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google / Firebase</a>, <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat</a> e <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase</a>.</p>
+
+    <h2>11. Alterações a Esta Política de Privacidade</h2>
+    <p>Podemos atualizar esta Política de Privacidade periodicamente para refletir novos Aplicativos da WorldScaleSD, evoluções técnicas ou exigências legais e regulatórias. As alterações entram em vigor mediante publicação nesta página, com atualização da "Data de Vigência" abaixo.</p>
+
+    <h2>12. Contato e Encarregado pelo Tratamento de Dados (DPO)</h2>
+    <p>Se você tiver dúvidas sobre esta Política de Privacidade, desejar exercer direitos previstos na LGPD, GDPR ou CCPA/CPRA ou solicitar a exclusão de dados relacionados a qualquer aplicativo da WorldScaleSD, entre em contato com o nosso Encarregado pelo Tratamento de Dados Pessoais (DPO) / Canal de Privacidade:</p>
+    <ul>
+        <li><strong>Controlador / Empresa:</strong> WorldScaleSD</li>
+        <li><strong>Encarregado (DPO) / Canal de Privacidade:</strong> Equipe de Privacidade — WorldScaleSD</li>
+        <li><strong>E-mail:</strong> <a href="mailto:worldscalesd@gmail.com">worldscalesd@gmail.com</a></li>
+    </ul>
+
+    <p><strong>Data de Vigência:</strong> 14 de Dezembro de 2026</p>
 
 </body>
 </html>
